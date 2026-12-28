@@ -1,0 +1,6 @@
+evidence/submit_*.py
+solution_text.txt
+*.precheck_bak_*.docx
+/_gate_evidence/
+/evidence/precheck_result*.json
+/evidence/waiter_result*.json

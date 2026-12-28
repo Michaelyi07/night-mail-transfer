@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>地下邮差 · 夜班投递</title><link rel="icon" href="data:,"><link rel="stylesheet" href="reference/night.css">
+<header><div class="bar">
+<div class="logo"><canvas width="46" height="32" id="mark"></canvas><div>地下邮差<small>UNDERGROUND POST</small></div></div>
+<div class="tools"><label><select id="route" aria-label="选择线路"><option>01　末班投递</option><option>02　三格试验线</option></select></label><button id="reset" title="重新开始" aria-label="重新开始"></button><button id="help" aria-label="玩法说明" title="玩法说明">?</button></div>
+</div></header>
+<main>
+<section>
+<div class="map">
+<div class="mapbar"><nav><button id="b1">B1　站厅层</button><button id="b2">B2　隧道层</button></nav><div class="steps">步数 <strong id="count">000</strong></div></div>
+<canvas id="board" width="720" height="432" aria-label="迷宫地图，点击相邻格移动"></canvas>
+<div class="legend" id="legend"></div>
+</div>
+<div class="control">
+<div class="pad"><button data-a="L" aria-label="左">←</button><div><button data-a="U" aria-label="上">↑</button><button data-a="D" aria-label="下">↓</button></div><button data-a="R" aria-label="右">→</button></div>
+<button data-a="W">等待 <kbd>空格</kbd></button><button data-a="X">换层 <kbd>X</kbd></button>
+<div class="feedback" role="status" id="msg"></div></div>
+</section>
+<aside>
+<article class="ticket"><canvas width="320" height="106" id="city" aria-label="月夜地铁插画"></canvas>
+<div class="order"><div class="kicker">投递任务 <span>EXPRESS</span></div><h2 id="job"></h2><div id="tasks"></div></div></article>
+<article class="schedule"><h3>时闸预报 <small>从下一步起</small></h3><div id="times"></div><div id="toggle"><label><input type="checkbox" id="seal">永久封闭中格</label></div></article>
+<article class="guide"><h3>路线助手 <span id="result"></span></h3>
+<div id="directions"></div>
+<button id="solve">规划最短路线</button>
+<div class="row"><button id="play">播放</button><button id="once">单步</button><button id="replay">本局回放</button></div>
+</article>
+</aside></main>
+<dialog id="rules"><h2>夜班手册</h2>
+<p>用方向键、WASD 或点击相邻地砖移动。先去左下角青色换乘梯，按 X 下到 B2，取钥匙后从另一座梯返回 B1，穿过锁门到达红色信箱。</p>
+<p>走、换层和等待都计一步。空格原地等待。闸门按进入时的步数放行，绿色表示可进，斜纹表示关闭，停留和离开不限。楼层标签只供查看。</p>
+<p>规划从当前位置出发。虚线表示计划，金点表示足迹。○ 等待，⇅ 换层。本局回放从起点重演已走的有效操作。切线或重开清空记录。</p>
+<p>试验线只在第 2 步允许进入中格，勾选永久封闭可检验无解。</p>
+<form method="dialog"><button>明白了</button></form></dialog>
+<script type="module" src="reference/app.mjs"></script></html>

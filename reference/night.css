@@ -1,0 +1,34 @@
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 30% 20%,#201b3a55,transparent 70%),#0c0e1b;color:#eeefff;font:15px "Microsoft YaHei",sans-serif;min-height:100vh;--gold:#ffce64;--line:#323550;--muted:#a5a9c5;--green:#5ae6c3}
+header{border-bottom:1px solid #282941;background:#101222}
+.bar,main{max-width:1160px;width:94%;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.bar{height:84px}.logo,.tools,nav,.mapbar,.row,.control,.pad,.steps,.legend,.legend span,h3,.kicker{display:flex;align-items:center;gap:10px}
+.logo{font-size:25px;font-weight:950;letter-spacing:3px;color:var(--gold);gap:14px}.logo small{display:block;font:700 10px monospace;letter-spacing:1.9px;color:#aaaaca;margin-top:2px}
+canvas{image-rendering:pixelated;display:block}#mark{width:64px}
+button,select{font:inherit;font-weight:600;color:inherit;background:#242841;border:1px solid #393e5a;border-radius:9px;min-height:41px;padding:0 14px;cursor:pointer;touch-action:manipulation}
+select{padding-right:8px}option{background:#191d31}.tools button{width:42px;padding:0;font:700 21px monospace}.tools svg{width:21px;vertical-align:middle}button:hover:not(:disabled),select:hover{border-color:#a79ae6;filter:brightness(1.15)}button:active:not(:disabled){transform:translateY(2px)}button:disabled{opacity:.52;cursor:default}button:focus-visible,select:focus-visible{outline:2px solid var(--gold)}
+main{align-items:stretch;gap:22px;margin:26px auto 32px;display:grid;grid-template-columns:minmax(0,1fr) 322px}
+.map,article,.control,dialog{background:#171a2d;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 7px 20px #05061230}
+.map{padding:0 16px}.mapbar,.control,.kicker,h3,.legend{justify-content:space-between}.mapbar{height:70px}nav{gap:5px;border-radius:11px;padding:4px;background:#0d1021}
+nav button{background:none;border:1px solid transparent;color:var(--muted);min-height:36px;font-size:14px}nav .on{color:#efeaff;background:#494074;border-color:#7765ae}
+.steps{color:var(--muted);font-size:14px}.steps strong{font:bold 30px monospace;color:var(--gold);letter-spacing:2px}
+#board{width:100%;border-radius:7px;cursor:pointer;touch-action:manipulation}
+.legend{height:58px;color:#c0c3dc;font-size:13px;justify-content:space-around;gap:2px}.legend span{gap:6px}.legend canvas{width:24px}
+section,aside{display:flex;flex-direction:column;gap:16px;min-width:0}.control{flex:1;padding:12px 18px;min-height:106px;gap:12px}
+.pad{gap:4px}.pad div{display:grid;gap:4px}.pad button{padding:0;width:42px;min-height:36px;font:21px monospace;color:#dfdcff}.control>button{height:52px;white-space:nowrap}kbd{font:12px monospace;border:1px solid #545675;border-radius:4px;color:#c5c5dc;padding:2px 5px;margin-left:5px}
+.feedback{flex:1;line-height:1.65;font-size:14px;color:var(--gold);border-left:1px solid var(--line);padding-left:18px;margin-left:6px}
+#city{width:100%}.order,.schedule,.guide{padding:17px 20px}.kicker{font-size:13px;font-weight:bold;color:var(--gold);letter-spacing:2px}.kicker span{font:italic bold 11px monospace;border:1px solid #c59c55;padding:2px 6px;letter-spacing:1px;transform:rotate(-5deg)}
+h2{margin:7px 0 10px;font-size:21px;letter-spacing:.6px}#tasks{font-size:14px;color:#bbbfd8;line-height:1.9}#tasks b{color:var(--green)}#tasks i{font-style:normal;color:#8b8fac}
+h3{margin:0 0 13px;font-size:16px}h3 small{font-size:12px;color:var(--muted);font-weight:400}
+#times>div{display:grid;align-items:center;grid-template-columns:25px repeat(6,1fr);gap:5px;height:31px;text-align:center;font:bold 14px monospace}
+#times span{border-radius:4px;background:repeating-linear-gradient(130deg,#493046 0 4px,#39293f 4px 8px);height:24px;line-height:24px;color:#ffabc2}#times .open{background:#21514f;color:#7dffe1}#times .num{color:var(--muted);font-size:12px;height:19px;font-weight:400}
+#toggle{margin:12px 0 2px;color:#ffd3df}input{accent-color:var(--gold)}
+.guide{flex:1;display:flex;flex-direction:column;justify-content:center}#result{color:var(--green);font-size:13px}
+#directions{color:#d3c6ff;white-space:nowrap;overflow:auto;font:bold 18px monospace;letter-spacing:2px;scrollbar-width:thin}#directions:not(:empty){margin-bottom:10px}
+#solve,dialog button{background:var(--gold);color:#291e22;border-color:#f7d993;border-bottom:3px solid #c0873f;font-weight:bold;min-height:46px;width:100%}
+.row{margin-top:11px;gap:6px}.row button{flex:1;padding:0 5px;font-size:14px}.row button:last-child{flex:1.45}
+#directions.hint{font:13px/1.65 "Microsoft YaHei",sans-serif;letter-spacing:0;white-space:normal;color:var(--muted)}
+dialog{color:inherit;max-width:min(440px,94%);padding:24px;line-height:1.7;max-height:90vh;overflow:auto}dialog::backdrop{background:#08091ac9}
+@media(min-width:901px) and (max-height:835px){.bar{height:68px}main{margin:14px auto;max-width:1090px;grid-template-columns:minmax(0,1fr) 302px}.bar{max-width:1090px}.mapbar{height:58px}.legend{height:48px}aside,section{gap:12px}.order,.schedule,.guide{padding:12px 17px}h3{margin-bottom:8px}#tasks{line-height:1.68}.control{min-height:98px;padding:8px 14px}}
+@media(max-width:1060px){kbd{display:none}.control{flex-wrap:wrap}.feedback{flex-basis:100%;border:0;padding:0;text-align:center}.legend canvas{width:19px}.legend span{gap:3px}}
+@media(max-width:900px){main{display:flex;flex-direction:column;margin:14px auto;gap:12px}.bar{height:67px}.logo{font-size:19px;gap:6px}.logo small{font-size:8px;letter-spacing:1px}#mark{width:39px}.tools{gap:5px}.tools button{width:34px;min-height:35px}select{font-size:13px;padding:0 3px;min-height:35px}.map{padding:0 8px}.mapbar{height:54px}section,aside{gap:12px}.control{padding:9px 12px;gap:7px;justify-content:space-evenly}.control>button{height:46px}.legend{font-size:12px;height:44px}.steps strong{font-size:23px}.steps{gap:4px;font-size:12px}nav button{font-size:12px;padding:0 8px;min-height:30px}#city{width:42%;object-fit:cover}.ticket{display:flex}.order{padding:12px;flex:1}h2{font-size:17px}.kicker span{display:none}#tasks{font-size:12px}.legend span{flex-direction:column;gap:0}.legend{height:51px}.feedback{font-size:13px;margin:0}.schedule,.guide{padding:14px 18px}}
+@media(max-width:405px){#mark{display:none}.pad button{width:36px}.control>button{padding:0 11px}.logo{letter-spacing:1px}}

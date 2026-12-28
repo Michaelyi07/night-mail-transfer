@@ -1,0 +1,61 @@
+2026-12-28T16:39:15+08:00 Windows 10.0.19045 playwright 1.59.0
+2026-12-28T16:39:15+08:00 node --version exit 0 v22.23.1
+
+2026-12-28T16:39:17+08:00 node test.mjs exit 0 line WRR 3
+expired=null closed=null
+night RRDWDLLDDDDXRRRRUURRUURRUUDDWWRRUURRDDDDLLLLDDLLXRWWRRRUULLUURRUURR 67
+PASS movement, phase, replay, boundaries
+
+2026-12-28T16:39:18+08:00 node rubric/check.mjs exit 0 night first 67 transitions 39432
+line first 3 transitions 24
+closed unreached through 80 transitions 480
+PASS independent layers, missing key, gates A/B/C cut, absolute entry window
+relaxed cut A states 4 no path
+relaxed cut B states 175 no path
+relaxed cut C states 127 no path
+relaxed cut K states 99 no path
+
+2026-12-28T16:39:18+08:00 node test.mjs 2 exit 1 line WRR 3
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+3 !== 2
+
+    at <root>/test.mjs:11:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 3,
+  expected: 2,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.23.1
+
+2026-12-28T16:39:18+08:00 node serve.mjs loopback ready 200
+Chrome 159.0.8154.113
+fresh 0 1 False False 0
+manual deviation 2 1 False False 0
+reset during plan 0 1 False False 0
+A rejected 3 1 False False 0
+inspect both floors 12 2 False False 0
+picked up 26 2 True False 0
+night delivered 67 1 True True 0
+full night replay 67 1 True True 0
+line replay 3 1 False True 0
+buttons 3 1 False True 0
+expired 2 1 False False 0
+sealed while playing 0 1 False False 0
+sealed wait and blocked movement 2 1 False False 0
+erase completed segments 0 1 False False 0
+phone buttons 1 1 False False 0
+standalone offline 1 1 False False 66
+HTTP [['/', 200], ['reference/night.css', 200], ['reference/app.mjs', 200], ['reference/engine.mjs', 200], ['reference/art.mjs', 200], ['inputs/routes.json', 200]] external [] errors []
+2026-12-28T16:39:53+08:00 PASS browser
+exit=0

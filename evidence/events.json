@@ -1,0 +1,320 @@
+{
+  "tests": [
+    {
+      "at": "2026-12-28T16:39:22+08:00",
+      "test": "fresh",
+      "state": {
+        "x": 1,
+        "y": 1,
+        "f": 0,
+        "t": 0,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "",
+        "trail": 1,
+        "playing": false
+      },
+      "info": "前往左下角的换乘梯，去 B2 取钥匙。"
+    },
+    {
+      "at": "2026-12-28T16:39:23+08:00",
+      "test": "manual deviation",
+      "state": {
+        "x": 1,
+        "y": 1,
+        "f": 0,
+        "t": 2,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "RL",
+        "trail": 3,
+        "playing": false
+      },
+      "info": "邮差在 B1 · 第 2 步"
+    },
+    {
+      "at": "2026-12-28T16:39:25+08:00",
+      "test": "reset during plan",
+      "state": {
+        "x": 1,
+        "y": 1,
+        "f": 0,
+        "t": 0,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "",
+        "trail": 1,
+        "playing": false
+      },
+      "info": "前往左下角的换乘梯，去 B2 取钥匙。"
+    },
+    {
+      "at": "2026-12-28T16:39:26+08:00",
+      "test": "A rejected",
+      "state": {
+        "x": 3,
+        "y": 2,
+        "f": 0,
+        "t": 3,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "RRD",
+        "trail": 4,
+        "playing": false
+      },
+      "info": "闸门 A 关闭，可原地等候"
+    },
+    {
+      "at": "2026-12-28T16:39:27+08:00",
+      "test": "inspect both floors",
+      "state": {
+        "x": 1,
+        "y": 7,
+        "f": 1,
+        "t": 12,
+        "key": false,
+        "won": false,
+        "view": 1,
+        "plan": "",
+        "actions": "RRDWDLLDDDDX",
+        "trail": 13,
+        "playing": false
+      },
+      "info": "已到换乘梯，按 X 换层。"
+    },
+    {
+      "at": "2026-12-28T16:39:27+08:00",
+      "test": "picked up",
+      "state": {
+        "x": 9,
+        "y": 1,
+        "f": 1,
+        "t": 26,
+        "key": true,
+        "won": false,
+        "view": 1,
+        "plan": "",
+        "actions": "RRDWDLLDDDDXRRRRUURRUURRUU",
+        "trail": 27,
+        "playing": false
+      },
+      "info": "钥匙已入袋，从右侧换乘梯返回。"
+    },
+    {
+      "at": "2026-12-28T16:39:28+08:00",
+      "test": "night delivered",
+      "state": {
+        "x": 13,
+        "y": 1,
+        "f": 0,
+        "t": 67,
+        "key": true,
+        "won": true,
+        "view": 0,
+        "plan": "",
+        "actions": "RRDWDLLDDDDXRRRRUURRUURRUUDDWWRRUURRDDDDLLLLDDLLXRWWRRRUULLUURRUURR",
+        "trail": 68,
+        "playing": false
+      },
+      "info": "投递成功！共 67 步。"
+    },
+    {
+      "at": "2026-12-28T16:39:45+08:00",
+      "test": "full night replay",
+      "state": {
+        "x": 13,
+        "y": 1,
+        "f": 0,
+        "t": 67,
+        "key": true,
+        "won": true,
+        "view": 0,
+        "plan": "",
+        "actions": "RRDWDLLDDDDXRRRRUURRUURRUUDDWWRRUURRDDDDLLLLDDLLXRWWRRRUULLUURRUURR",
+        "trail": 68,
+        "playing": false
+      },
+      "info": "投递成功！共 67 步。"
+    },
+    {
+      "at": "2026-12-28T16:39:48+08:00",
+      "test": "line replay",
+      "state": {
+        "x": 2,
+        "y": 0,
+        "f": 0,
+        "t": 3,
+        "key": false,
+        "won": true,
+        "view": 0,
+        "plan": "",
+        "actions": "WRR",
+        "trail": 4,
+        "playing": false
+      },
+      "info": "投递成功！共 3 步。"
+    },
+    {
+      "at": "2026-12-28T16:39:49+08:00",
+      "test": "buttons",
+      "state": {
+        "x": 2,
+        "y": 0,
+        "f": 0,
+        "t": 3,
+        "key": false,
+        "won": true,
+        "view": 0,
+        "plan": "",
+        "actions": "WRR",
+        "trail": 4,
+        "playing": false
+      },
+      "info": "投递成功！共 3 步。"
+    },
+    {
+      "at": "2026-12-28T16:39:49+08:00",
+      "test": "expired",
+      "state": {
+        "x": 0,
+        "y": 0,
+        "f": 0,
+        "t": 2,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "WW",
+        "trail": 3,
+        "playing": false
+      },
+      "info": "已错过第 2 步，无解，请重开。"
+    },
+    {
+      "at": "2026-12-28T16:39:50+08:00",
+      "test": "sealed while playing",
+      "state": {
+        "x": 0,
+        "y": 0,
+        "f": 0,
+        "t": 0,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "",
+        "trail": 1,
+        "playing": false
+      },
+      "info": "中格永久封闭，无解。"
+    },
+    {
+      "at": "2026-12-28T16:39:50+08:00",
+      "test": "sealed wait and blocked movement",
+      "state": {
+        "x": 0,
+        "y": 0,
+        "f": 0,
+        "t": 2,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "WW",
+        "trail": 3,
+        "playing": false
+      },
+      "info": "中格永久封闭，无解。"
+    },
+    {
+      "at": "2026-12-28T16:39:51+08:00",
+      "test": "erase completed segments",
+      "state": {
+        "x": 0,
+        "y": 0,
+        "f": 0,
+        "t": 0,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "",
+        "trail": 1,
+        "playing": false
+      },
+      "info": "中格永久封闭，无解。"
+    },
+    {
+      "at": "2026-12-28T16:39:51+08:00",
+      "test": "phone buttons",
+      "state": {
+        "x": 2,
+        "y": 1,
+        "f": 0,
+        "t": 1,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "",
+        "actions": "R",
+        "trail": 2,
+        "playing": false
+      },
+      "info": "邮差在 B1 · 第 1 步"
+    },
+    {
+      "at": "2026-12-28T16:39:53+08:00",
+      "test": "standalone offline",
+      "state": {
+        "x": 2,
+        "y": 1,
+        "f": 0,
+        "t": 1,
+        "key": false,
+        "won": false,
+        "view": 0,
+        "plan": "RDWDLLDDDDXRRRRUURRUURRUUDDWWRRUURRDDDDLLLLDDLLXRWWRRRUULLUURRUURR",
+        "actions": "R",
+        "trail": 2,
+        "playing": false
+      },
+      "info": "邮差在 B1 · 第 1 步"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    [
+      "/",
+      200
+    ],
+    [
+      "reference/night.css",
+      200
+    ],
+    [
+      "reference/app.mjs",
+      200
+    ],
+    [
+      "reference/engine.mjs",
+      200
+    ],
+    [
+      "reference/art.mjs",
+      200
+    ],
+    [
+      "inputs/routes.json",
+      200
+    ]
+  ],
+  "external": []
+}
